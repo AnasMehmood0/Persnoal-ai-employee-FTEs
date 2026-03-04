@@ -1,0 +1,742 @@
+/* ============================================================
+   SPACING SYSTEM & RESPONSIVENESS - SENIOR FRONTEND ARCHITECT
+   Professional 8pt Grid System & Complete Responsiveness
+   ============================================================ */
+
+/* ============================================================
+   CSS VARIABLES - Design System
+   ============================================================ */
+
+:root {
+    /* ============================================================
+       SPACING SCALE - 8pt Grid System
+       ============================================================ */
+    
+    --space-1:  4px;    /* 0.25rem - Extra small */
+    --space-2:  8px;    /* 0.5rem - Small */
+    --space-3:  16px;   /* 1rem - Medium */
+    --space-4:  24px;   /* 1.5rem - Medium-Large */
+    --space-5:  32px;   /* 2rem - Large */
+    --space-6:  48px;   /* 3rem - Extra Large */
+    --space-7:  64px;   /* 4rem - XXL */
+    --space-8:  80px;   /* 5rem - XXXL */
+    
+    /* ============================================================
+       CONTAINER - Max Width & Padding
+       ============================================================ */
+    
+    --container-max: 1280px;        /* Max content width */
+    --container-padding-x: 64px;    /* Desktop horizontal padding */
+    
+    /* ============================================================
+       SECTION SPACING - Vertical Rhythm
+       ============================================================ */
+    
+    --section-padding-y: 80px;      /* Section top/bottom padding */
+    --section-gap: 64px;            /* Gap between sections */
+    
+    /* ============================================================
+       TYPOGRAPHY SCALE - Responsive
+       ============================================================ */
+    
+    /* Headline Sizes */
+    --headline-desktop: clamp(3rem, 5vw, 3.75rem);  /* 48px - 60px */
+    --headline-tablet:  2.5rem;                     /* 40px */
+    --headline-mobile:  clamp(2rem, 5vw, 2.25rem);  /* 32px - 36px */
+    
+    /* Subheading Sizes */
+    --subhead-desktop: 1.25rem;   /* 20px */
+    --subhead-tablet:  1.125rem;  /* 18px */
+    --subhead-mobile:  1rem;      /* 16px */
+    
+    /* ============================================================
+       BREAKPOINTS
+       ============================================================ */
+    
+    --bp-desktop:    1440px;
+    --bp-laptop:     1024px;
+    --bp-tablet:     768px;
+    --bp-mobile:     375px;
+    
+    /* ============================================================
+       COLORS
+       ============================================================ */
+    
+    --primary-color: #2563eb;
+    --primary-dark: #1e40af;
+    --secondary-color: #10b981;
+    --accent-color: #f59e0b;
+    --dark-bg: #0f172a;
+    --darker-bg: #020617;
+    --light-bg: #f8fafc;
+    --text-dark: #1e293b;
+    --text-light: #64748b;
+    --white: #ffffff;
+    
+    /* ============================================================
+       EFFECTS
+       ============================================================ */
+    
+    --border-radius: 12px;
+    --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    --box-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================
+   GLOBAL RESET & BASE STYLES
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background: var(--white);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================================
+   CONTAINER SYSTEM - Centered & Constrained
+   ============================================================ */
+
+.container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 var(--container-padding-x);
+}
+
+/* Responsive Container Padding */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+}
+
+/* ============================================================
+   SECTION SPACING - Consistent Vertical Rhythm
+   ============================================================ */
+
+section {
+    padding: var(--section-padding-y) 0;
+}
+
+/* Section Spacing Variants */
+.section-tight {
+    padding: var(--space-6) 0;
+}
+
+.section-loose {
+    padding: var(--space-8) 0;
+}
+
+/* ============================================================
+   HERO SECTION - Perfect Spacing & Responsiveness
+   ============================================================ */
+
+.hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--white);
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-8) 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 720px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Hero Spacing - 8pt Grid */
+.hero-badge {
+    margin-bottom: var(--space-6);    /* 24px */
+}
+
+.hero-title {
+    margin-bottom: var(--space-4);    /* 16px */
+    font-size: var(--headline-desktop);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.hero-subtitle {
+    margin-bottom: var(--space-8);    /* 32px */
+    font-size: var(--subhead-desktop);
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+.hero-features {
+    margin-bottom: var(--space-10);   /* 40px */
+    gap: var(--space-4);              /* 16px */
+}
+
+.hero-buttons {
+    margin-bottom: var(--space-8);    /* 32px */
+    gap: var(--space-5);              /* 20px */
+}
+
+.hero-badges {
+    gap: var(--space-5);              /* 20px */
+}
+
+/* Hero Responsive Typography */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: var(--headline-tablet);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 85vh;
+        padding: var(--space-6) 0;
+    }
+    
+    .hero-title {
+        font-size: var(--headline-mobile);
+    }
+    
+    .hero-subtitle {
+        font-size: var(--subhead-tablet);
+    }
+}
+
+@media (max-width: 375px) {
+    .hero {
+        min-height: 80vh;
+        padding: var(--space-5) 0;
+    }
+    
+    .hero-title {
+        font-size: 2rem;  /* 32px */
+    }
+    
+    .hero-subtitle {
+        font-size: var(--subhead-mobile);
+    }
+}
+
+/* ============================================================
+   STATS SECTION - Spacing & Grid
+   ============================================================ */
+
+.stats {
+    padding: var(--section-padding-y) 0;
+    background: var(--light-bg);
+}
+
+.stats-header {
+    margin-bottom: var(--space-8);    /* 32px */
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-6);              /* 48px */
+}
+
+.stat-card {
+    padding: var(--space-6);          /* 48px */
+}
+
+/* Stats Responsive */
+@media (max-width: 1024px) {
+    .stats-grid {
+        gap: var(--space-5);          /* 32px */
+    }
+}
+
+@media (max-width: 768px) {
+    .stats {
+        padding: var(--space-6) 0;
+    }
+    
+    .stats-header {
+        margin-bottom: var(--space-6);
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);          /* 16px */
+    }
+}
+
+/* ============================================================
+   FEATURES SECTION - Grid & Spacing
+   ============================================================ */
+
+.features {
+    padding: var(--section-padding-y) 0;
+}
+
+.section-header {
+    margin-bottom: var(--space-8);    /* 32px */
+    text-align: center;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--space-6);              /* 48px */
+}
+
+.feature-card {
+    padding: var(--space-6);          /* 48px */
+}
+
+/* Features Responsive */
+@media (max-width: 1024px) {
+    .features-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: var(--space-5);          /* 32px */
+    }
+}
+
+@media (max-width: 768px) {
+    .features {
+        padding: var(--space-6) 0;
+    }
+    
+    .section-header {
+        margin-bottom: var(--space-6);
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);          /* 16px */
+    }
+}
+
+/* ============================================================
+   DEMO SECTION - Spacing
+   ============================================================ */
+
+.demo {
+    padding: var(--section-padding-y) 0;
+    background: var(--light-bg);
+}
+
+.video-wrapper {
+    margin: var(--space-8) auto;      /* 32px */
+    max-width: 900px;
+}
+
+.demo-cta {
+    margin-top: var(--space-8);       /* 32px */
+    gap: var(--space-5);              /* 20px */
+}
+
+/* Demo Responsive */
+@media (max-width: 768px) {
+    .demo {
+        padding: var(--space-6) 0;
+    }
+    
+    .video-wrapper {
+        margin: var(--space-6) auto;
+    }
+    
+    .demo-cta {
+        flex-direction: column;
+        margin-top: var(--space-6);
+    }
+}
+
+/* ============================================================
+   ARCHITECTURE SECTION - Diagram Spacing
+   ============================================================ */
+
+.architecture {
+    padding: var(--section-padding-y) 0;
+}
+
+.architecture-diagram {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-6);              /* 48px */
+    margin-bottom: var(--space-8);    /* 32px */
+}
+
+.diagram-card {
+    padding: var(--space-6);          /* 48px */
+}
+
+.tech-stack {
+    margin-top: var(--space-8);       /* 32px */
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--space-4);              /* 16px */
+}
+
+/* Architecture Responsive */
+@media (max-width: 1024px) {
+    .architecture-diagram {
+        flex-wrap: wrap;
+        gap: var(--space-5);
+    }
+}
+
+@media (max-width: 768px) {
+    .architecture {
+        padding: var(--space-6) 0;
+    }
+    
+    .architecture-diagram {
+        flex-direction: column;
+        gap: var(--space-4);
+    }
+    
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ============================================================
+   CTA SECTION - Spacing
+   ============================================================ */
+
+.cta {
+    padding: var(--section-padding-y) 0;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--white);
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cta h2 {
+    margin-bottom: var(--space-4);    /* 16px */
+}
+
+.cta p {
+    margin-bottom: var(--space-8);    /* 32px */
+}
+
+.cta-buttons {
+    gap: var(--space-5);              /* 20px */
+}
+
+/* CTA Responsive */
+@media (max-width: 768px) {
+    .cta {
+        padding: var(--space-6) 0;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+    }
+}
+
+/* ============================================================
+   FOOTER - Spacing
+   ============================================================ */
+
+.footer {
+    padding: var(--space-8) 0 var(--space-6);
+    background: var(--darker-bg);
+    color: #94a3b8;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-8);              /* 48px */
+    margin-bottom: var(--space-8);    /* 32px */
+}
+
+.footer-section {
+    padding: 0;
+}
+
+.footer-section h4 {
+    margin-bottom: var(--space-4);    /* 16px */
+}
+
+.footer-section ul li {
+    margin-bottom: var(--space-2);    /* 8px */
+}
+
+/* Footer Responsive */
+@media (max-width: 768px) {
+    .footer {
+        padding: var(--space-6) 0 var(--space-5);
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+}
+
+/* ============================================================
+   BUTTONS - Consistent Spacing
+   ============================================================ */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);              /* 8px */
+    height: 56px;
+    padding: var(--space-4) var(--space-8);  /* 16px 32px */
+    min-width: 200px;
+}
+
+.btn-lg {
+    height: 56px;
+    padding: var(--space-4) var(--space-8);
+    min-width: 220px;
+}
+
+/* Mobile Buttons */
+@media (max-width: 768px) {
+    .btn {
+        width: 100%;
+        height: 52px;
+    }
+}
+
+@media (max-width: 375px) {
+    .btn {
+        height: 48px;
+        padding: var(--space-3) var(--space-6);
+    }
+}
+
+/* ============================================================
+   BADGES - Consistent Spacing
+   ============================================================ */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);              /* 8px */
+    height: 40px;
+    padding: var(--space-2) var(--space-5);  /* 8px 20px */
+    min-width: 160px;
+}
+
+/* Mobile Badges */
+@media (max-width: 768px) {
+    .badge {
+        height: 38px;
+        min-width: 140px;
+    }
+}
+
+@media (max-width: 375px) {
+    .badge {
+        width: 100%;
+        max-width: 280px;
+        height: 40px;
+    }
+}
+
+/* ============================================================
+   UTILITY CLASSES - Spacing
+   ============================================================ */
+
+/* Margin Utilities */
+.m-0 { margin: 0; }
+.m-1 { margin: var(--space-1); }
+.m-2 { margin: var(--space-2); }
+.m-3 { margin: var(--space-3); }
+.m-4 { margin: var(--space-4); }
+.m-5 { margin: var(--space-5); }
+.m-6 { margin: var(--space-6); }
+.m-7 { margin: var(--space-7); }
+.m-8 { margin: var(--space-8); }
+
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: var(--space-1); }
+.mt-2 { margin-top: var(--space-2); }
+.mt-3 { margin-top: var(--space-3); }
+.mt-4 { margin-top: var(--space-4); }
+.mt-5 { margin-top: var(--space-5); }
+.mt-6 { margin-top: var(--space-6); }
+.mt-7 { margin-top: var(--space-7); }
+.mt-8 { margin-top: var(--space-8); }
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: var(--space-1); }
+.mb-2 { margin-bottom: var(--space-2); }
+.mb-3 { margin-bottom: var(--space-3); }
+.mb-4 { margin-bottom: var(--space-4); }
+.mb-5 { margin-bottom: var(--space-5); }
+.mb-6 { margin-bottom: var(--space-6); }
+.mb-7 { margin-bottom: var(--space-7); }
+.mb-8 { margin-bottom: var(--space-8); }
+
+/* Padding Utilities */
+.p-0 { padding: 0; }
+.p-1 { padding: var(--space-1); }
+.p-2 { padding: var(--space-2); }
+.p-3 { padding: var(--space-3); }
+.p-4 { padding: var(--space-4); }
+.p-5 { padding: var(--space-5); }
+.p-6 { padding: var(--space-6); }
+.p-7 { padding: var(--space-7); }
+.p-8 { padding: var(--space-8); }
+
+.pt-0 { padding-top: 0; }
+.pt-1 { padding-top: var(--space-1); }
+.pt-2 { padding-top: var(--space-2); }
+.pt-3 { padding-top: var(--space-3); }
+.pt-4 { padding-top: var(--space-4); }
+.pt-5 { padding-top: var(--space-5); }
+.pt-6 { padding-top: var(--space-6); }
+.pt-7 { padding-top: var(--space-7); }
+.pt-8 { padding-top: var(--space-8); }
+
+.pb-0 { padding-bottom: 0; }
+.pb-1 { padding-bottom: var(--space-1); }
+.pb-2 { padding-bottom: var(--space-2); }
+.pb-3 { padding-bottom: var(--space-3); }
+.pb-4 { padding-bottom: var(--space-4); }
+.pb-5 { padding-bottom: var(--space-5); }
+.pb-6 { padding-bottom: var(--space-6); }
+.pb-7 { padding-bottom: var(--space-7); }
+.pb-8 { padding-bottom: var(--space-8); }
+
+/* Gap Utilities */
+.gap-0 { gap: 0; }
+.gap-1 { gap: var(--space-1); }
+.gap-2 { gap: var(--space-2); }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }
+.gap-5 { gap: var(--space-5); }
+.gap-6 { gap: var(--space-6); }
+.gap-7 { gap: var(--space-7); }
+.gap-8 { gap: var(--space-8); }
+
+/* ============================================================
+   RESPONSIVE BREAKPOINTS - Complete Coverage
+   ============================================================ */
+
+/* Large Desktop (1920px+) */
+@media (min-width: 1920px) {
+    :root {
+        --container-max: 1400px;
+    }
+}
+
+/* Desktop (1440px - 1919px) */
+@media (max-width: 1919px) and (min-width: 1440px) {
+    :root {
+        --container-max: 1280px;
+    }
+}
+
+/* Laptop (1024px - 1439px) */
+@media (max-width: 1439px) and (min-width: 1024px) {
+    :root {
+        --container-padding-x: 48px;
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+    :root {
+        --container-padding-x: 32px;
+        --section-padding-y: 64px;
+    }
+}
+
+/* Mobile Large (481px - 767px) */
+@media (max-width: 767px) and (min-width: 481px) {
+    :root {
+        --container-padding-x: 20px;
+        --section-padding-y: 48px;
+    }
+}
+
+/* Mobile Small (≤375px) */
+@media (max-width: 375px) {
+    :root {
+        --container-padding-x: 16px;
+        --section-padding-y: 40px;
+        --headline-mobile: 2rem;
+    }
+}
+
+/* ============================================================
+   ACCESSIBILITY - Spacing
+   ============================================================ */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* High Contrast */
+@media (prefers-contrast: high) {
+    .container {
+        max-width: 100%;
+    }
+}
+
+/* Large Text */
+@media (prefers-reduced-size: more) {
+    :root {
+        --headline-desktop: 2.5rem;
+        --headline-mobile: 1.75rem;
+    }
+}
+
+/* ============================================================
+   PRINT STYLES - Spacing
+   ============================================================ */
+
+@media print {
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    section {
+        padding: 20px 0;
+    }
+    
+    .hero {
+        min-height: auto;
+        padding: 40px 0;
+    }
+}
