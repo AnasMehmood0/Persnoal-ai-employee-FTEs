@@ -1828,3 +1828,488 @@ Spacing System (8pt Grid):
         border: 1px solid #ccc;
     }
 }
+/* ============================================================
+   CTA BUTTONS & BADGES - UI SYSTEM DESIGNER
+   Perfect Alignment, Visual Weight & Symmetry
+   ============================================================ */
+
+/* ============================================================
+   CTA BUTTONS - Perfect Alignment
+   ============================================================ */
+
+/* Button Container - Centered Group */
+.hero-buttons {
+    /* Layout: Perfectly Centered */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-5); /* 20px gap (16-24px range) */
+    margin-bottom: var(--space-8); /* 32px to badges */
+    animation: fadeInUp 0.8s ease-out 0.8s backwards;
+}
+
+/* Base Button - Shared Styles */
+.btn {
+    /* Dimensions: Consistent */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px; /* Fixed height for consistency */
+    min-width: 200px; /* Minimum width */
+    
+    /* Padding: Equal vertical & horizontal */
+    padding: var(--space-4) var(--space-8); /* 16px 32px */
+    
+    /* Typography: Consistent */
+    font-size: 1rem; /* 16px */
+    font-weight: 600; /* Semibold */
+    line-height: 1;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    white-space: nowrap;
+    
+    /* Border Radius: Consistent */
+    border-radius: var(--border-radius); /* 12px */
+    
+    /* Transition: Smooth */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Border: None by default */
+    border: 2px solid transparent;
+    
+    /* Cursor */
+    cursor: pointer;
+}
+
+/* Icon Styling */
+.btn i {
+    font-size: 1.25rem; /* 20px */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: var(--space-2); /* 8px */
+}
+
+/* Primary Button - Stronger Visual Weight */
+.btn-primary {
+    /* Background: Solid */
+    background: var(--white);
+    
+    /* Text: High Contrast */
+    color: var(--primary-color);
+    
+    /* Border: None */
+    border: 2px solid transparent;
+    
+    /* Shadow: Slight */
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+.btn-primary:hover {
+    /* Transform: Lift */
+    transform: translateY(-2px);
+    
+    /* Shadow: Stronger */
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.4);
+    
+    /* Background: Slightly darker */
+    background: #f8fafc;
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
+}
+
+/* Secondary Button - Less Visual Weight */
+.btn-secondary {
+    /* Background: Transparent/Light */
+    background: rgba(255, 255, 255, 0.1);
+    
+    /* Text: White */
+    color: var(--white);
+    
+    /* Border: Visible */
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    
+    /* Shadow: None */
+    box-shadow: none;
+    
+    /* Backdrop Filter */
+    backdrop-filter: blur(10px);
+}
+
+.btn-secondary:hover {
+    /* Transform: Lift */
+    transform: translateY(-2px);
+    
+    /* Background: Stronger */
+    background: rgba(255, 255, 255, 0.2);
+    
+    /* Border: Stronger */
+    border-color: rgba(255, 255, 255, 0.5);
+    
+    /* Shadow: Subtle */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary:active {
+    transform: translateY(0);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Large Button Variant */
+.btn-lg {
+    height: 56px;
+    padding: var(--space-4) var(--space-8); /* 16px 32px */
+    font-size: 1rem; /* 16px */
+    min-width: 220px;
+}
+
+/* ============================================================
+   RESPONSIVE BUTTONS - Mobile First
+   ============================================================ */
+
+/* Desktop (1024px+) */
+@media (min-width: 1024px) {
+    .hero-buttons {
+        gap: var(--space-5); /* 20px */
+    }
+    
+    .btn {
+        height: 56px;
+        min-width: 200px;
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .hero-buttons {
+        gap: var(--space-4); /* 16px */
+        flex-wrap: wrap;
+    }
+    
+    .btn {
+        height: 52px;
+        min-width: 180px;
+        font-size: 0.9375rem; /* 15px */
+    }
+}
+
+/* Mobile Large (481px - 767px) */
+@media (max-width: 767px) and (min-width: 481px) {
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto var(--space-8);
+        gap: var(--space-3); /* 12px vertical */
+    }
+    
+    .btn {
+        width: 100%;
+        height: 52px;
+        min-width: auto;
+        font-size: 0.9375rem; /* 15px */
+    }
+}
+
+/* Mobile Small (≤480px) */
+@media (max-width: 480px) {
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto var(--space-6);
+        gap: var(--space-3); /* 12px vertical */
+    }
+    
+    .btn {
+        width: 100%;
+        height: 48px;
+        min-width: auto;
+        padding: var(--space-3) var(--space-6); /* 12px 24px */
+        font-size: 0.9375rem; /* 15px */
+    }
+    
+    .btn-lg {
+        height: 48px;
+        padding: var(--space-3) var(--space-6);
+    }
+}
+
+/* ============================================================
+   TIER BADGES - Perfect Alignment
+   ============================================================ */
+
+/* Badge Container - Centered Row */
+.hero-badges {
+    /* Layout: Perfectly Centered */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-5); /* 20px gap (16-24px range) */
+    margin: 0 auto;
+    animation: fadeInUp 0.8s ease-out 1s backwards;
+}
+
+/* Base Badge - Shared Styles */
+.badge {
+    /* Dimensions: Consistent */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px; /* Fixed height */
+    min-width: 160px;
+    
+    /* Padding: Equal */
+    padding: var(--space-2) var(--space-5); /* 8px 20px */
+    
+    /* Typography: Consistent */
+    font-size: 0.875rem; /* 14px */
+    font-weight: 600; /* Semibold */
+    line-height: 1;
+    letter-spacing: 0;
+    text-align: center;
+    white-space: nowrap;
+    
+    /* Border Radius: Consistent */
+    border-radius: 50px; /* Pill shape */
+    
+    /* Border: Consistent */
+    border: 2px solid transparent;
+    
+    /* Icon Styling */
+    i {
+        font-size: 1rem; /* 16px */
+        margin-right: var(--space-2); /* 8px */
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+/* Gold Badge - High Contrast */
+.badge-gold {
+    /* Background: Subtle */
+    background: rgba(245, 158, 11, 0.1);
+    
+    /* Text: High Contrast */
+    color: #fbbf24; /* Bright gold */
+    
+    /* Border: Visible */
+    border: 2px solid #fbbf24;
+    
+    /* Shadow: Subtle */
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.2);
+}
+
+/* Platinum Badge - Increased Contrast */
+.badge-platinum {
+    /* Background: Subtle */
+    background: rgba(16, 185, 129, 0.1);
+    
+    /* Text: Higher Contrast */
+    color: #34d399; /* Bright platinum */
+    
+    /* Border: Visible */
+    border: 2px solid #34d399;
+    
+    /* Shadow: Subtle */
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.2);
+}
+
+/* ============================================================
+   RESPONSIVE BADGES - Mobile First
+   ============================================================ */
+
+/* Desktop (1024px+) */
+@media (min-width: 1024px) {
+    .hero-badges {
+        gap: var(--space-5); /* 20px */
+    }
+    
+    .badge {
+        height: 40px;
+        min-width: 160px;
+        font-size: 0.875rem; /* 14px */
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .hero-badges {
+        gap: var(--space-4); /* 16px */
+    }
+    
+    .badge {
+        height: 38px;
+        min-width: 150px;
+        font-size: 0.8125rem; /* 13px */
+        padding: var(--space-2) var(--space-4);
+    }
+}
+
+/* Mobile Large (481px - 767px) */
+@media (max-width: 767px) and (min-width: 481px) {
+    .hero-badges {
+        flex-direction: row;
+        justify-content: center;
+        gap: var(--space-3); /* 12px */
+        width: 100%;
+    }
+    
+    .badge {
+        height: 38px;
+        min-width: 140px;
+        font-size: 0.8125rem; /* 13px */
+        padding: var(--space-2) var(--space-3);
+    }
+}
+
+/* Mobile Small (≤480px) */
+@media (max-width: 480px) {
+    .hero-badges {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-2); /* 8px vertical */
+        width: 100%;
+    }
+    
+    .badge {
+        width: 100%;
+        max-width: 280px;
+        height: 40px;
+        min-width: auto;
+        font-size: 0.8125rem; /* 13px */
+        padding: var(--space-2) var(--space-4);
+    }
+}
+
+/* ============================================================
+   VISUAL HIERARCHY - Buttons & Badges
+   ============================================================ */
+
+/*
+Visual Weight (Strongest to Weakest):
+
+1. PRIMARY BUTTON ⭐⭐⭐⭐⭐
+   - Solid white background
+   - High contrast (white on blue)
+   - Shadow effect
+   - Strongest visual weight
+
+2. GOLD BADGE ⭐⭐⭐⭐
+   - Bright gold color
+   - Border + background
+   - High contrast
+   - Strong visual weight
+
+3. PLATINUM BADGE ⭐⭐⭐⭐
+   - Bright platinum color
+   - Border + background
+   - High contrast
+   - Strong visual weight
+
+4. SECONDARY BUTTON ⭐⭐⭐
+   - Transparent background
+   - Border only
+   - Lower contrast
+   - Less visual weight
+*/
+
+/* ============================================================
+   ACCESSIBILITY - Buttons & Badges
+   ============================================================ */
+
+/* Focus States */
+.btn:focus-visible,
+.badge:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .btn,
+    .badge {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .btn-primary {
+        background: var(--white);
+        color: #000;
+        border: 3px solid var(--white);
+    }
+    
+    .btn-secondary {
+        background: transparent;
+        color: var(--white);
+        border: 3px solid var(--white);
+    }
+    
+    .badge-gold {
+        background: #000;
+        color: #fbbf24;
+        border: 3px solid #fbbf24;
+    }
+    
+    .badge-platinum {
+        background: #000;
+        color: #34d399;
+        border: 3px solid #34d399;
+    }
+}
+
+/* ============================================================
+   BUTTON & BADGE SPECIFICATIONS
+   ============================================================ */
+
+/*
+CTA BUTTONS:
+- Height: 56px (48px mobile)
+- Min Width: 200px (full width mobile)
+- Padding: 16px 32px
+- Font Size: 16px (15px mobile)
+- Font Weight: 600
+- Border Radius: 12px
+- Gap: 20px (12px mobile vertical)
+
+TIER BADGES:
+- Height: 40px
+- Min Width: 160px (full width mobile)
+- Padding: 8px 20px
+- Font Size: 14px (13px mobile)
+- Font Weight: 600
+- Border Radius: 50px (pill)
+- Gap: 20px (8px mobile vertical)
+
+SPACING:
+- Buttons to Badges: 32px
+- Between Buttons: 20px (12px mobile)
+- Between Badges: 20px (8px mobile)
+*/
+
+/* ============================================================
+   PRINT STYLES
+   ============================================================ */
+
+@media print {
+    .btn {
+        display: inline-block;
+        border: 2px solid #000;
+        background: none;
+        color: #000;
+        box-shadow: none;
+    }
+    
+    .badge {
+        border: 2px solid #000;
+        background: none;
+        color: #000;
+    }
+}
