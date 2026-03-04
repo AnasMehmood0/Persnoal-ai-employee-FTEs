@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Employee - Interactive Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .demo-dashboard {
+            padding: 2rem 0;
+            background: var(--light-bg);
+        }
+        
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .dashboard-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+        
+        .dashboard-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .metric:last-child {
+            border-bottom: none;
+        }
+        
+        .metric-label {
+            color: var(--text-light);
+        }
+        
+        .metric-value {
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+        
+        .status-healthy {
+            color: var(--accent-color);
+        }
+        
+        .status-pending {
+            color: var(--gold-color);
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .btn-small {
+            padding: 0.4rem 1rem;
+            font-size: 0.85rem;
+        }
+        
+        .demo-notice {
+            background: #fef3c7;
+            border: 2px solid var(--gold-color);
+            padding: 1rem;
+            border-radius: var(--border-radius);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🤖 AI Employee Demo</div>
+            <ul class="nav-links">
+                <li><a href="index.html">← Back to Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="demo-dashboard">
+        <div class="container">
+            <div class="demo-notice">
+                <strong>📌 Demo Mode</strong> - This shows a preview of the AI Employee dashboard. 
+                In production, this would connect to your live Odoo instance and cloud agents.
+            </div>
+            
+            <h1 style="text-align: center; margin-bottom: 1rem;">AI Employee Dashboard Preview</h1>
+            <p style="text-align: center; color: var(--text-light);">See what the AI Employee interface looks like</p>
+            
+            <div class="dashboard-grid">
+                <!-- Overview Card -->
+                <div class="dashboard-card">
+                    <h3>📊 Overview</h3>
+                    <div class="metric">
+                        <span class="metric-label">Pending Emails</span>
+                        <span class="metric-value status-pending">5</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Draft Posts</span>
+                        <span class="metric-value status-pending">3</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Revenue (MTD)</span>
+                        <span class="metric-value">$125,500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">System Status</span>
+                        <span class="metric-value status-healthy">✅ Healthy</span>
+                    </div>
+                </div>
+                
+                <!-- Pending Approvals Card -->
+                <div class="dashboard-card">
+                    <h3>📧 Pending Approvals</h3>
+                    <div style="margin-top: 1rem;">
+                        <div style="background: var(--light-bg); padding: 1rem; border-radius: var(--border-radius); margin-bottom: 1rem;">
+                            <strong>Email #1</strong>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">
+                                From: client@example.com<br>
+                                Subject: Re: Project Inquiry
+                            </p>
+                            <div class="action-buttons">
+                                <button class="btn btn-primary btn-small">Approve</button>
+                                <button class="btn btn-secondary btn-small">Reject</button>
+                            </div>
+                        </div>
+                        
+                        <div style="background: var(--light-bg); padding: 1rem; border-radius: var(--border-radius);">
+                            <strong>LinkedIn Post</strong>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">
+                                Weekly Wins post draft ready
+                            </p>
+                            <div class="action-buttons">
+                                <button class="btn btn-primary btn-small">Approve</button>
+                                <button class="btn btn-secondary btn-small">Reject</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Financial Summary Card -->
+                <div class="dashboard-card">
+                    <h3>💰 Financial Summary</h3>
+                    <div class="metric">
+                        <span class="metric-label">Invoices</span>
+                        <span class="metric-value">27</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Revenue</span>
+                        <span class="metric-value">$125,500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Expenses</span>
+                        <span class="metric-value">$663</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Net Profit</span>
+                        <span class="metric-value" style="color: var(--accent-color);">$124,837</span>
+                    </div>
+                    <div class="action-buttons">
+                        <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" target="_blank" 
+                           class="btn btn-primary btn-small">View on GitHub</a>
+                    </div>
+                </div>
+                
+                <!-- Audit Logs Card -->
+                <div class="dashboard-card">
+                    <h3>📝 Recent Audit Logs</h3>
+                    <div style="font-size: 0.85rem; color: var(--text-light);">
+                        <div style="padding: 0.5rem 0; border-bottom: 1px solid #e5e7eb;">
+                            <strong>03:46 PM</strong> - Email sent to client@example.com
+                        </div>
+                        <div style="padding: 0.5rem 0; border-bottom: 1px solid #e5e7eb;">
+                            <strong>03:30 PM</strong> - Invoice #27 created ($1,000)
+                        </div>
+                        <div style="padding: 0.5rem 0; border-bottom: 1px solid #e5e7eb;">
+                            <strong>03:15 PM</strong> - CEO Briefing generated
+                        </div>
+                        <div style="padding: 0.5rem 0; border-bottom: 1px solid #e5e7eb;">
+                            <strong>03:00 PM</strong> - Error recovery test passed
+                        </div>
+                        <div style="padding: 0.5rem 0;">
+                            <strong>02:45 PM</strong> - LinkedIn draft created
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <h3>Want to See the Real Thing?</h3>
+                <p style="color: var(--text-light); margin: 1rem 0;">
+                    This is a demo preview. The full dashboard connects to Odoo, Gmail, and cloud agents.
+                </p>
+                <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" target="_blank" 
+                   class="btn btn-primary btn-large">
+                    View Full Project on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" style="margin-top: 4rem;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 AI Employee Project. Built for Personal AI Employee Hackathon.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

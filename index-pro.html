@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal AI Employee - Your Digital FTE that works 24/7 managing emails, social media, accounting, and business operations">
+    <meta name="keywords" content="AI, Automation, Employee, Odoo, MCP, Gold Tier, Hackathon">
+    <meta name="author" content="Anas Mehmood">
+    
+    <title>AI Employee - Your Digital Full-Time Employee</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navbar-perfect.css">
+
+    <!-- Open Graph for social sharing -->
+    <meta property="og:title" content="AI Employee - Your Digital FTE">
+    <meta property="og:description" content="Personal AI that works 24/7 managing your business">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="og-image.png">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-content">
+            <i class="fas fa-robot fa-3x"></i>
+            <p>Initializing AI Employee...</p>
+        </div>
+    </div>
+
+    <!-- Navigation - Pixel Perfect -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <!-- Logo Section -->
+            <a href="#" class="navbar-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <span class="logo-text">AI Employee</span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a href="#features" class="nav-link">
+                        <span class="nav-text">Features</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#demo" class="nav-link">
+                        <span class="nav-text">Demo</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#stats" class="nav-link">
+                        <span class="nav-text">Stats</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#architecture" class="nav-link">
+                        <span class="nav-text">Architecture</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <!-- CTA Button -->
+            <div class="navbar-cta">
+                <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" target="_blank" class="btn btn-nav">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+            
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animated Background -->
+    <section class="hero">
+        <div class="hero-bg-animation">
+            <div class="circuit-board"></div>
+            <div class="floating-icons">
+                <i class="fas fa-envelope"></i>
+                <i class="fas fa-chart-line"></i>
+                <i class="fas fa-robot"></i>
+                <i class="fas fa-database"></i>
+                <i class="fas fa-cloud"></i>
+            </div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-trophy"></i>
+                <span>Hackathon Submission</span>
+            </div>
+            
+            <h1 class="hero-title">
+                Your Personal <span class="gradient-text">AI Employee</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Works 24/7 Managing Your Business So You Don't Have To
+            </p>
+            
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Email Automation</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Social Media</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Odoo Accounting</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>CEO Briefings</span>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="#demo" class="btn btn-primary btn-lg">
+                    <i class="fas fa-play-circle"></i>
+                    Watch Demo
+                </a>
+                <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" target="_blank" class="btn btn-secondary btn-lg">
+                    <i class="fab fa-github"></i>
+                    View on GitHub
+                </a>
+            </div>
+            
+            <div class="hero-badges">
+                <span class="badge badge-gold">
+                    <i class="fas fa-medal"></i>
+                    Gold Tier Complete
+                </span>
+                <span class="badge badge-platinum">
+                    <i class="fas fa-rocket"></i>
+                    Platinum In Progress
+                </span>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Stats Section with Animated Counters -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-header">
+                <h2>Project Statistics</h2>
+                <p>Impressive numbers that show the scale of this project</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card" data-target="87">
+                    <div class="stat-icon">
+                        <i class="fas fa-file-code"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="count">0</span>+
+                    </div>
+                    <div class="stat-label">Files Created</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-target="7000">
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="count">0</span>+
+                    </div>
+                    <div class="stat-label">Lines of Code</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-target="71">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="count">0</span>+
+                    </div>
+                    <div class="stat-label">Hours Invested</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-target="12">
+                    <div class="stat-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="count">0</span>/<span class="count">12</span>
+                    </div>
+                    <div class="stat-label">Gold Features</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar" style="width: 100%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section with Icons -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Gold Tier Features</span>
+                <h2>All 12 Requirements Complete</h2>
+                <p class="section-subtitle">Every Gold Tier requirement implemented, tested, and documented</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                    </div>
+                    <h3>Email Automation</h3>
+                    <p>Gmail Watcher monitors emails, drafts responses, and sends via MCP server</p>
+                    <ul class="feature-checklist">
+                        <li><i class="fas fa-check"></i> Automatic email detection</li>
+                        <li><i class="fas fa-check"></i> Smart response drafting</li>
+                        <li><i class="fas fa-check"></i> MCP email sending</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-pill">Gmail API</span>
+                        <span class="tech-pill">MCP</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                    </div>
+                    <h3>Odoo Accounting</h3>
+                    <p>Full integration with Odoo Community for invoicing and financial tracking</p>
+                    <ul class="feature-checklist">
+                        <li><i class="fas fa-check"></i> Invoice creation via API</li>
+                        <li><i class="fas fa-check"></i> Payment tracking</li>
+                        <li><i class="fas fa-check"></i> Financial reports</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-pill">Odoo 18</span>
+                        <span class="tech-pill">JSON-RPC</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Automated posting to LinkedIn, Facebook, Instagram, and Twitter</p>
+                    <ul class="feature-checklist">
+                        <li><i class="fas fa-check"></i> 6 MCP servers</li>
+                        <li><i class="fas fa-check"></i> Auto-post drafts</li>
+                        <li><i class="fas fa-check"></i> Engagement tracking</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-pill">MCP</span>
+                        <span class="tech-pill">Playwright</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                    </div>
+                    <h3>CEO Briefings</h3>
+                    <p>Automated weekly business audits with revenue and bottleneck analysis</p>
+                    <ul class="feature-checklist">
+                        <li><i class="fas fa-check"></i> Revenue tracking</li>
+                        <li><i class="fas fa-check"></i> Bottleneck identification</li>
+                        <li><i class="fas fa-check"></i> Proactive suggestions</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">Odoo</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <h3>Error Recovery</h3>
+                    <p>Comprehensive error handling with 5 error types and circuit breakers</p>
+                    <ul class="feature-checklist">
+                        <li><i class="fas fa-check"></i> 5 error classifications</li>
+                        <li><i class="fas fa-check"></i> Exponential backoff</li>
+                        <li><i class="fas fa-check"></i> Circuit breakers</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">Retry Logic</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                    </div>
+                    <h3>Audit Logging</h3>
+                    <p>Every action logged in JSON format with 90-day retention</p>
+                    <ul class="feature-checklist">
+                        <li><i class="fas fa-check"></i> JSON format logs</li>
+                        <li><i class="fas fa-check"></i> 90-day retention</li>
+                        <li><i class="fas fa-check"></i> Full audit trail</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-pill">JSON</span>
+                        <span class="tech-pill">Logging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">See It In Action</span>
+                <h2>Watch The Complete Demo</h2>
+                <p class="section-subtitle">See all features working in a 5-7 minute demo video</p>
+            </div>
+            
+            <div class="video-wrapper">
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <h3>Demo Video Coming Soon</h3>
+                    <p>Record and embed your 5-7 minute demo video here</p>
+                    <div class="video-features">
+                        <div class="video-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Live Dashboard Demo</span>
+                        </div>
+                        <div class="video-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Code Walkthrough</span>
+                        </div>
+                        <div class="video-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Test Results</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="demo-cta">
+                <a href="demo.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-gamepad"></i>
+                    Interactive Demo
+                </a>
+                <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs/blob/main/AI_Employee_Vault/GOLD_TIER_VERIFICATION.md" 
+                   target="_blank" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-file-alt"></i>
+                    View Verification Doc
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section class="architecture" id="architecture">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">System Architecture</span>
+                <h2>Built with Modern Technologies</h2>
+                <p class="section-subtitle">Scalable, secure, and production-ready architecture</p>
+            </div>
+            
+            <div class="architecture-content">
+                <div class="architecture-diagram">
+                    <div class="diagram-card cloud-tier">
+                        <div class="diagram-header">
+                            <i class="fas fa-cloud"></i>
+                            <h4>Cloud Tier (24/7)</h4>
+                        </div>
+                        <ul class="diagram-list">
+                            <li><i class="fas fa-envelope"></i> Gmail Watcher</li>
+                            <li><i class="fas fa-file-alt"></i> Draft Replies</li>
+                            <li><i class="fas fa-heartbeat"></i> Health Monitor</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagram-arrow">
+                        <i class="fas fa-exchange-alt"></i>
+                        <span>Git Sync</span>
+                    </div>
+                    
+                    <div class="diagram-card local-tier">
+                        <div class="diagram-header">
+                            <i class="fas fa-home"></i>
+                            <h4>Local Tier</h4>
+                        </div>
+                        <ul class="diagram-list">
+                            <li><i class="fas fa-thumbs-up"></i> Approve/Reject</li>
+                            <li><i class="fas fa-paper-plane"></i> Execute Sends</li>
+                            <li><i class="fas fa-comments"></i> WhatsApp/Banking</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagram-arrow">
+                        <i class="fas fa-database"></i>
+                        <span>JSON-RPC</span>
+                    </div>
+                    
+                    <div class="diagram-card odoo-tier">
+                        <div class="diagram-header">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Odoo ERP</h4>
+                        </div>
+                        <ul class="diagram-list">
+                            <li><i class="fas fa-file-invoice-dollar"></i> Invoices</li>
+                            <li><i class="fas fa-credit-card"></i> Payments</li>
+                            <li><i class="fas fa-chart-bar"></i> Reports</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <h3>Technology Stack</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python 3.13</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>Odoo 18</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-network-wired"></i>
+                            <span>MCP Servers</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-google"></i>
+                            <span>Gmail API</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn API</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>Oracle Cloud</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-linux"></i>
+                            <span>Systemd</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to See More?</h2>
+                <p>Check out the complete codebase and documentation on GitHub</p>
+                <div class="cta-buttons">
+                    <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" 
+                       target="_blank" class="btn btn-large btn-primary">
+                        <i class="fab fa-github"></i>
+                        View on GitHub
+                    </a>
+                    <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs/blob/main/AI_Employee_Vault/GOLD_TIER_VERIFICATION.md" 
+                       target="_blank" class="btn btn-large btn-secondary">
+                        <i class="fas fa-file-contract"></i>
+                        Gold Tier Verification
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <h3>AI Employee</h3>
+                    </div>
+                    <p>Personal AI that works 24/7 managing your business operations</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#demo">Demo</a></li>
+                        <li><a href="#stats">Stats</a></li>
+                        <li><a href="#architecture">Architecture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" target="_blank">GitHub</a></li>
+                        <li><a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs/blob/main/AI_Employee_Vault/GOLD_TIER_VERIFICATION.md" target="_blank">Verification</a></li>
+                        <li><a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs/blob/main/AI_Employee_Vault/COMPLETE_REQUIREMENTS_CHECK.md" target="_blank">Requirements</a></li>
+                        <li><a href="demo.html">Interactive Demo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:your-email@example.com">Email Us</a>
+                        </li>
+                        <li>
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/AnasMehmood0/Persnoal-ai-employee-FTEs" target="_blank">GitHub Issues</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AI Employee Project. Built for Personal AI Employee Hackathon.</p>
+                <p class="footer-note">Made with <i class="fas fa-heart"></i> and lots of coffee ☕</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="navbar-perfect.js"></script>
+</body>
+</html>
