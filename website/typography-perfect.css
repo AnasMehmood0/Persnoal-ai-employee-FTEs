@@ -1,0 +1,522 @@
+/* ============================================================
+   TYPOGRAPHY HIERARCHY - SENIOR PRODUCT DESIGNER
+   Professional Typography & Readability Improvements
+   ============================================================ */
+
+/* ============================================================
+   HEADLINE TYPOGRAPHY - Strong Impact
+   ============================================================ */
+
+.hero-title {
+    /* Font Size: Responsive with clamp */
+    font-size: clamp(2rem, 5vw, 3.75rem); /* Mobile 32px → Desktop 60px */
+    
+    /* Font Weight: Bold for impact */
+    font-weight: 700;
+    
+    /* Line Height: 110-120% for headlines */
+    line-height: 1.15; /* 115% - perfect balance */
+    
+    /* Letter Spacing: Tight for modern look */
+    letter-spacing: -0.03em; /* -0.03em modern tight */
+    
+    /* Max Width: Constrain for readability */
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Color: White with gradient */
+    background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    
+    /* Animation */
+    animation: fadeInUp 0.8s ease-out 0.2s backwards;
+}
+
+/* Responsive Breakpoints - Headline */
+
+/* Large Desktop (1920px+) */
+@media (min-width: 1920px) {
+    .hero-title {
+        font-size: 3.75rem; /* 60px */
+        line-height: 1.1;
+    }
+}
+
+/* Desktop (1024px - 1919px) */
+@media (max-width: 1919px) and (min-width: 1024px) {
+    .hero-title {
+        font-size: clamp(3rem, 4vw, 3.5rem); /* 48px - 56px */
+        line-height: 1.15;
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem; /* 40px */
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+    }
+}
+
+/* Mobile Large (481px - 767px) */
+@media (max-width: 767px) and (min-width: 481px) {
+    .hero-title {
+        font-size: 2.25rem; /* 36px */
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+    }
+}
+
+/* Mobile Small (≤480px) */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem; /* 32px */
+        line-height: 1.2;
+        letter-spacing: -0.01em;
+        max-width: 100%;
+    }
+}
+
+/* ============================================================
+   SUBHEADING TYPOGRAPHY - Readability Focus
+   ============================================================ */
+
+.hero-subtitle {
+    /* Font Size: Slightly smaller than headline */
+    font-size: clamp(1.125rem, 2vw, 1.25rem); /* 18px - 20px */
+    
+    /* Font Weight: Regular for contrast */
+    font-weight: 400;
+    
+    /* Line Height: 140-160% for readability */
+    line-height: 1.6; /* 160% - comfortable reading */
+    
+    /* Opacity: 80-85% white */
+    color: rgba(255, 255, 255, 0.85); /* 85% opacity */
+    
+    /* Spacing: Proper margin from headline */
+    margin-top: var(--space-4); /* 16px from headline */
+    margin-bottom: var(--space-8); /* 32px to features */
+    
+    /* Max Width: Optimal reading width */
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Animation */
+    animation: fadeInUp 0.8s ease-out 0.4s backwards;
+}
+
+/* Responsive Breakpoints - Subheading */
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .hero-subtitle {
+        font-size: 1.25rem; /* 20px */
+        line-height: 1.6;
+    }
+}
+
+/* Tablet */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .hero-subtitle {
+        font-size: 1.125rem; /* 18px */
+        line-height: 1.6;
+        margin-top: var(--space-3);
+        margin-bottom: var(--space-6);
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .hero-subtitle {
+        font-size: 1rem; /* 16px */
+        line-height: 1.6;
+        margin-top: var(--space-3);
+        margin-bottom: var(--space-6);
+        max-width: 100%;
+    }
+}
+
+/* ============================================================
+   FEATURE LIST TYPOGRAPHY - Icon Alignment
+   ============================================================ */
+
+.hero-features {
+    /* Layout: Perfect alignment */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-4); /* 16px between items */
+    margin-bottom: var(--space-10); /* 40px to buttons */
+    animation: fadeInUp 0.8s ease-out 0.6s backwards;
+}
+
+.hero-feature {
+    /* Layout: Icon + Text baseline alignment */
+    display: inline-flex;
+    align-items: baseline; /* Baseline alignment */
+    gap: var(--space-2); /* 8px - reduced space */
+    
+    /* Background: Subtle */
+    background: rgba(255, 255, 255, 0.15);
+    padding: var(--space-3) var(--space-5); /* 12px 20px */
+    border-radius: 50px;
+    backdrop-filter: blur(10px);
+    
+    /* Typography: Consistent weight */
+    font-size: 0.9375rem; /* 15px */
+    font-weight: 500; /* Medium weight */
+    line-height: 1; /* Single line height */
+    letter-spacing: -0.01em;
+    color: var(--white);
+    
+    /* Animation */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero-feature:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Icon Styling - Perfect Alignment */
+.hero-feature i {
+    /* Size: Match text x-height */
+    font-size: 1rem; /* Same as text */
+    
+    /* Color: Green checkmark */
+    color: #4ade80; /* Bright green */
+    
+    /* Alignment: Perfect baseline */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 1em; /* Match text height */
+    line-height: 1;
+    
+    /* Spacing: Reduced gap */
+    margin: 0;
+}
+
+/* Responsive Breakpoints - Features */
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .hero-features {
+        gap: var(--space-4); /* 16px */
+    }
+    
+    .hero-feature {
+        font-size: 0.9375rem; /* 15px */
+        padding: var(--space-3) var(--space-5);
+    }
+}
+
+/* Tablet */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .hero-features {
+        gap: var(--space-3); /* 12px */
+    }
+    
+    .hero-feature {
+        font-size: 0.875rem; /* 14px */
+        padding: var(--space-2) var(--space-4);
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .hero-features {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-3); /* 12px */
+        width: 100%;
+    }
+    
+    .hero-feature {
+        width: 100%;
+        max-width: 320px;
+        font-size: 0.875rem; /* 14px */
+        justify-content: center;
+    }
+}
+
+/* ============================================================
+   CTA BUTTONS TYPOGRAPHY - Strong Hierarchy
+   ============================================================ */
+
+.hero-buttons {
+    /* Layout: Centered */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-4); /* 16px between buttons */
+    margin-bottom: var(--space-8); /* 32px to badges */
+    animation: fadeInUp 0.8s ease-out 0.8s backwards;
+}
+
+/* Button Typography */
+.btn {
+    /* Font Weight: Semibold for buttons */
+    font-weight: 600;
+    
+    /* Font Size: Responsive */
+    font-size: clamp(0.9375rem, 1.5vw, 1rem); /* 15px - 16px */
+    
+    /* Line Height: Single line */
+    line-height: 1;
+    
+    /* Letter Spacing: Slight tight */
+    letter-spacing: -0.01em;
+    
+    /* Icon Alignment */
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2); /* 8px */
+}
+
+.btn i {
+    font-size: 1.125rem; /* 18px - slightly larger */
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Primary Button */
+.btn-primary {
+    font-weight: 600;
+}
+
+/* Secondary Button */
+.btn-secondary {
+    font-weight: 600;
+}
+
+/* Large Buttons */
+.btn-lg {
+    padding: var(--space-4) var(--space-8); /* 16px 32px */
+    font-size: 1rem; /* 16px */
+    font-weight: 600;
+}
+
+/* Responsive Breakpoints - Buttons */
+
+/* Mobile */
+@media (max-width: 767px) {
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: var(--space-3); /* 12px */
+    }
+    
+    .btn-lg {
+        width: 100%;
+        justify-content: center;
+        padding: var(--space-3) var(--space-6); /* 12px 24px */
+    }
+}
+
+/* ============================================================
+   STATUS BADGES TYPOGRAPHY - Supporting Text
+   ============================================================ */
+
+.hero-badges {
+    /* Layout: Centered */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-3); /* 12px */
+    animation: fadeInUp 0.8s ease-out 1s backwards;
+}
+
+.badge {
+    /* Font Size: Smaller supporting text */
+    font-size: 0.875rem; /* 14px */
+    
+    /* Font Weight: Medium */
+    font-weight: 500;
+    
+    /* Line Height: Single */
+    line-height: 1;
+    
+    /* Letter Spacing: Normal */
+    letter-spacing: 0;
+    
+    /* Padding: Balanced */
+    padding: var(--space-2) var(--space-4); /* 8px 16px */
+    
+    /* Border Radius: Pill shape */
+    border-radius: 50px;
+    
+    /* Display: Inline-flex for icon alignment */
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2); /* 8px */
+}
+
+.badge i {
+    font-size: 1rem; /* 16px */
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Gold Badge */
+.badge-gold {
+    background: rgba(245, 158, 11, 0.15);
+    color: #fbbf24;
+    border: 2px solid #fbbf24;
+    font-weight: 600;
+}
+
+/* Platinum Badge */
+.badge-platinum {
+    background: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    border: 2px solid #34d399;
+    font-weight: 600;
+}
+
+/* Responsive Breakpoints - Badges */
+
+/* Mobile */
+@media (max-width: 767px) {
+    .hero-badges {
+        flex-direction: column;
+        gap: var(--space-2); /* 8px */
+    }
+    
+    .badge {
+        font-size: 0.8125rem; /* 13px */
+        padding: var(--space-2) var(--space-3); /* 8px 12px */
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+}
+
+/* ============================================================
+   VISUAL HIERARCHY SUMMARY
+   ============================================================ */
+
+/*
+Hierarchy Order (Most to Least Important):
+
+1. HEADLINE (60px/48px/40px/36px/32px)
+   - Font Weight: 700 (Bold)
+   - Line Height: 115%
+   - Impact: Strongest
+
+2. CTA BUTTONS (16px/15px)
+   - Font Weight: 600 (Semibold)
+   - Line Height: 100%
+   - Impact: Strong
+
+3. SUBHEADING (20px/18px/16px)
+   - Font Weight: 400 (Regular)
+   - Line Height: 160%
+   - Opacity: 85%
+   - Impact: Medium
+
+4. FEATURE LIST (15px/14px)
+   - Font Weight: 500 (Medium)
+   - Line Height: 100%
+   - Impact: Medium
+
+5. STATUS BADGES (14px/13px)
+   - Font Weight: 500-600 (Medium-Semibold)
+   - Line Height: 100%
+   - Impact: Supporting
+
+Typography Scale:
+60px / 48px / 40px / 36px / 32px / 20px / 16px / 15px / 14px / 13px
+
+Spacing System (8pt Grid):
+64px / 48px / 40px / 32px / 24px / 16px / 12px / 8px / 4px
+*/
+
+/* ============================================================
+   ACCESSIBILITY - Typography
+   ============================================================ */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .hero-title,
+    .hero-subtitle,
+    .hero-features,
+    .hero-buttons,
+    .hero-badges {
+        animation: none !important;
+        opacity: 1 !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .hero-title {
+        background: none;
+        -webkit-text-fill-color: var(--white);
+        color: var(--white);
+    }
+    
+    .hero-subtitle {
+        opacity: 1;
+    }
+    
+    .hero-feature {
+        background: rgba(0, 0, 0, 0.8);
+        border: 2px solid var(--white);
+    }
+}
+
+/* Large Text Mode */
+@media (prefers-reduced-size: more) {
+    .hero-title {
+        font-size: 2.5rem; /* 40px - reduced for readability */
+    }
+    
+    .hero-subtitle {
+        font-size: 1.25rem; /* 20px */
+    }
+    
+    .hero-feature {
+        font-size: 1rem; /* 16px */
+    }
+}
+
+/* ============================================================
+   PRINT STYLES - Typography
+   ============================================================ */
+
+@media print {
+    .hero-title {
+        font-size: 24pt;
+        color: #000;
+        background: none;
+        -webkit-text-fill-color: #000;
+    }
+    
+    .hero-subtitle {
+        font-size: 14pt;
+        color: #333;
+    }
+    
+    .hero-feature {
+        font-size: 11pt;
+        background: none;
+        border: 1px solid #ccc;
+    }
+    
+    .btn {
+        display: none; /* Hide buttons in print */
+    }
+    
+    .badge {
+        font-size: 10pt;
+        border: 1px solid #ccc;
+    }
+}
